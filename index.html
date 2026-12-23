@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pillow Love Jamaica | Christmas Pillow Sale</title>
+<link rel="stylesheet" href="style.css"><script defer src="shop.js"></script></head>
+<body id="home">
+<svg style="position:absolute;width:0;height:0" xmlns="http://www.w3.org/2000/svg">
+<symbol id="wa" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M3.8 17A10 10 0 1 1 7 20.6L2 22z"/><path fill="currentColor" d="M8 6.5q-3.6 2.3.7 7.3t8.2 3.2q1.1-.9.9-2.4l-3-1.5-1.6 1.7a8 8 0 0 1-4-4l1.5-1.6-1.3-3z"/></symbol>
+<symbol id="love" viewBox="0 0 64 56"><path d="M25 50C-17 12 8 -7 24 22 34 -11 86 -3 25 50Z" stroke="currentColor" stroke-linecap="round" fill="none" stroke-width="4"/><path d="M20 53Q45 37 58 14" stroke="currentColor" stroke-width="2" fill="none"/></symbol></svg>
+<div class="banner"><i data-i="snowflake"></i>Christmas Sale <b>•</b> 25% off all pillows <i data-i="snowflake"></i></div>
+<header class="wrap"><a href="#home" class="brand"><svg><use href="#love"/></svg>Pillow<span>Love</span></a>
+<nav><a href="#home">Home</a><a href="#shop">Shop Pillows</a><a href="#order">How to Order</a></nav>
+<div class="actions"><button id="search" aria-label="Search pillows"><i data-i="search"></i></button><button id="saved" aria-label="Saved pillows"><i data-i="heart"></i><small></small></button>
+<a class="chat" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>WhatsApp</a>
+<button id="menu" aria-label="Toggle navigation"><i data-i="menu"></i></button></div></header>
+<main><section class="hero">
+<video muted playsinline loop preload="auto" poster="cover.jpg" src="christmas.mp4" aria-label="Tropical Bloom heart pillow beside a Christmas tree"></video>
+<div class="lights"></div>
+<div class="wrap"><div class="intro">
+<div class="eyebrow"><i data-i="gift"></i>Christmas Special</div>
+<h1>Cozy up for<br><em>Christmas</em><svg><use href="#love"/></svg></h1>
+<div class="price"><strong>J$3,000</strong><del>J$4,000</del><b>25% OFF</b></div>
+<a class="primary" href="#shop">Shop Pillows<i data-i="arrow-right"></i></a>
+</div></div>
+<button id="play" aria-label="Play video"><i data-i="play"></i></button>
+</section>
+<section class="wrap" id="shop"><div class="row"><h2>Shop Pillows</h2><div class="tabs"><button class="active">All Pillows</button><button><i data-i="heart"></i>Heart</button><button><i data-i="square"></i>Square</button></div></div>
+<div id="find" hidden><input type="search" placeholder="Search by name, colour or shape" aria-label="Search designs"><button aria-label="Close search"><i data-i="x"></i></button></div>
+<div id="grid"></div></section>
+<section id="order"><div class="wrap"><h2>How to Order</h2><div class="steps"><div><b>01</b><h3>Choose a pillow</h3>Tap a design to see the print up close and select your quantity.</div><div><b>02</b><h3>Send your order</h3>Add your name and notes. Share your order photo or open our WhatsApp chat and attach the saved image.</div><div><b>03</b><h3>Confirm the details</h3>Chat with us to confirm availability, payment and delivery.</div></div>
+<a class="chat" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Chat on WhatsApp</a></div></section>
+</main><footer class="wrap">Pillow Love Jamaica <span>All prices in Jamaican dollars (JMD)</span></footer>
+<dialog aria-labelledby="name"><div class="closebar"><button id="close" aria-label="Close"><i data-i="x"></i></button></div>
+<div class="preview">
+<canvas width="800" height="960" aria-label="Your personalised order image"></canvas>
+<button class="photo" hidden aria-label="Toggle magnification"><img alt=""><i data-i="zoom-in"></i></button>
+<button id="toggle">Zoom in on pillow</button></div>
+<div class="details"><div class="eyebrow">Your order</div><h2 id="name"></h2><select aria-label="Change pillow design"></select><p></p>
+<div class="price"><strong>J$3,000</strong><del>J$4,000</del><b>25% OFF</b></div>
+<div class="quantity">Quantity <button aria-label="Decrease quantity">−</button><output>1</output><button aria-label="Increase quantity">+</button></div>
+<div class="fields"><label>Your name (optional)<input id="customer" maxlength="42" autocomplete="given-name" placeholder="First name"></label>
+<label>Order notes (optional)<textarea id="notes" rows="2" maxlength="150" placeholder="Gift message, delivery area or special requests"></textarea></label></div>
+<div class="total" aria-live="polite">Subtotal <strong id="subtotal"></strong></div>
+<div class="tools"><button id="share" hidden>Share photo</button><a id="save" download>Save order photo</a></div>
+<a class="primary" id="buy" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Open WhatsApp</a>
+<div id="hint" role="status"></div></div></dialog>
+</body></html>
